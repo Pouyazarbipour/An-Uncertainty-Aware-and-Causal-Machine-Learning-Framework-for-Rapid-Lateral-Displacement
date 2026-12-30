@@ -1,6 +1,6 @@
-# An Uncertainty-Aware and Causal Machine Learning Framework for Rapid Lateral Displacement Prediction in Deep Basements with High-Rise Buildings
+# An Uncertainty-Aware and Interpretable Machine Learning Framework for Rapid Lateral Displacement Prediction in Deep Basements with High-Rise Buildings
 
-ML-based tool for prediction of effective fixed base level
+ML-based tool for prediction of effective fixed-base level
 
 ## Overview
 
@@ -51,7 +51,7 @@ For detailed guidance, refer to the [User & Technical Manual](https://github.com
 
 The underlying research is based on:
 
-> Zarbipour, P., Nasimi, Sh. &  Yazdani, M., (2026). An Uncertainty-Aware and Causal Machine Learning Framework for Rapid Lateral Displacement Prediction in Deep Basements with High-Rise Buildings. *Journal of Engineering Research*.
+> Zarbipour, P., Nasimi, Sh. &  Yazdani, M., (2026). An Uncertainty-Aware and Interpretable Machine Learning Framework for Rapid Lateral Displacement Prediction in Deep Basements with High-Rise Buildings. *Journal of Engineering Research*.
 
 Programmed by Pouya Zarbipour. For questions or feedback, please contact [pouyazarbipour@gmail.com](mailto:pouyazarbipour@gmail.com).
 
